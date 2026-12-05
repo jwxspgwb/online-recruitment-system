@@ -1,0 +1,574 @@
+/* 在线招聘求职系统 全站样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+    background: #f4f6f8;
+    color: #333;
+    font-size: 14px;
+}
+
+a {
+    color: #333;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #00a89f;
+}
+
+/* ---------- 顶部导航 ---------- */
+.header {
+    background: #20242b;
+    height: 56px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, .25);
+}
+
+.header-inner {
+    width: 1180px;
+    margin: 0 auto;
+    height: 56px;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: 36px;
+}
+
+.logo span {
+    color: #00bebd;
+}
+
+.nav a {
+    color: #d7dae0;
+    margin-right: 24px;
+    font-size: 15px;
+}
+
+.nav a:hover {
+    color: #00bebd;
+}
+
+.header-right {
+    margin-left: auto;
+    color: #d7dae0;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.header-right a {
+    color: #d7dae0;
+}
+
+.header-right a:hover {
+    color: #00bebd;
+}
+
+.btn-nav {
+    background: #00bebd;
+    color: #fff !important;
+    padding: 7px 16px;
+    border-radius: 4px;
+}
+
+.btn-nav:hover {
+    background: #00a89f;
+}
+
+/* ---------- 通用容器与按钮 ---------- */
+.container {
+    width: 1180px;
+    margin: 24px auto 40px;
+}
+
+.btn {
+    display: inline-block;
+    background: #00bebd;
+    color: #fff;
+    border: none;
+    padding: 10px 26px;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #00a89f;
+    color: #fff;
+}
+
+.btn-gray {
+    background: #e8eaed;
+    color: #555;
+}
+
+.btn-gray:hover {
+    background: #d9dce1;
+    color: #333;
+}
+
+.btn-danger {
+    background: #f56c6c;
+}
+
+.btn-danger:hover {
+    background: #e55454;
+    color: #fff;
+}
+
+.btn-small {
+    padding: 5px 14px;
+    font-size: 13px;
+}
+
+.msg {
+    background: #fff7e6;
+    border: 1px solid #ffe1a8;
+    color: #a86400;
+    padding: 10px 16px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+}
+
+.empty {
+    background: #fff;
+    padding: 48px 0;
+    text-align: center;
+    color: #999;
+    border-radius: 6px;
+}
+
+/* ---------- 首页 ---------- */
+.hero {
+    background: linear-gradient(120deg, #0d3b4c, #0e7c7b 60%, #00bebd);
+    color: #fff;
+    padding: 54px 0 60px;
+}
+
+.hero-inner {
+    width: 1180px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #cfeeed;
+    margin-bottom: 26px;
+}
+
+.search-box {
+    background: #fff;
+    border-radius: 6px;
+    display: flex;
+    padding: 6px;
+    width: 760px;
+    max-width: 100%;
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    padding: 0 14px;
+}
+
+.search-box button {
+    background: #00bebd;
+    color: #fff;
+    border: none;
+    font-size: 16px;
+    padding: 12px 42px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #00a89f;
+}
+
+.hero-tags {
+    margin-top: 16px;
+    color: #bfe6e5;
+    font-size: 13px;
+}
+
+.hero-tags a {
+    color: #e6f7f6;
+    margin-right: 14px;
+}
+
+.section-title {
+    font-size: 20px;
+    margin: 6px 0 16px;
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+}
+
+.section-title small {
+    color: #999;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+/* ---------- 职位卡片 ---------- */
+.job-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.job-card {
+    background: #fff;
+    border-radius: 6px;
+    padding: 20px 22px;
+    display: block;
+    transition: box-shadow .2s;
+}
+
+.job-card:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .10);
+    color: #333;
+}
+
+.job-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.job-title {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.salary {
+    color: #fa6a43;
+    font-size: 16px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.job-meta {
+    color: #888;
+    margin: 9px 0;
+}
+
+.job-meta .tag {
+    background: #f2f4f7;
+    border-radius: 3px;
+    padding: 2px 8px;
+    margin-right: 8px;
+    font-size: 12px;
+}
+
+.job-company {
+    color: #666;
+    border-top: 1px solid #f0f0f0;
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.job-company .count {
+    color: #00a89f;
+}
+
+/* ---------- 搜索筛选栏 ---------- */
+.filter-bar {
+    background: #fff;
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.filter-bar input[type=text] {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 9px 12px;
+    width: 260px;
+    font-size: 14px;
+    outline: none;
+}
+
+.filter-bar select {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 9px 10px;
+    font-size: 14px;
+    outline: none;
+    background: #fff;
+}
+
+/* ---------- 表单页 ---------- */
+.form-card {
+    background: #fff;
+    width: 560px;
+    max-width: 94%;
+    margin: 36px auto;
+    border-radius: 8px;
+    padding: 32px 40px 36px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .06);
+}
+
+.form-card.wide {
+    width: 760px;
+}
+
+.form-card h2 {
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.form-card .sub {
+    color: #999;
+    margin-bottom: 22px;
+}
+
+.form-item {
+    margin-bottom: 16px;
+}
+
+.form-item label {
+    display: block;
+    margin-bottom: 6px;
+    color: #555;
+}
+
+.form-item input[type=text],
+.form-item input[type=password],
+.form-item input[type=email],
+.form-item select,
+.form-item textarea {
+    width: 100%;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px 12px;
+    font-size: 14px;
+    outline: none;
+    font-family: inherit;
+}
+
+.form-item input:focus,
+.form-item select:focus,
+.form-item textarea:focus {
+    border-color: #00bebd;
+}
+
+.form-item textarea {
+    resize: vertical;
+}
+
+.form-row {
+    display: flex;
+    gap: 14px;
+}
+
+.form-row .form-item {
+    flex: 1;
+}
+
+.form-card .btn {
+    width: 100%;
+    margin-top: 6px;
+}
+
+.form-foot {
+    text-align: center;
+    margin-top: 16px;
+    color: #888;
+}
+
+.form-foot a {
+    color: #00a89f;
+}
+
+.role-pick {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.role-pick label {
+    flex: 1;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 12px 0;
+    text-align: center;
+    cursor: pointer;
+    color: #555;
+}
+
+.role-pick input {
+    display: none;
+}
+
+.role-pick label.checked {
+    border-color: #00bebd;
+    color: #00a89f;
+    background: #eefaf9;
+    font-weight: bold;
+}
+
+/* ---------- 职位详情 ---------- */
+.detail-card {
+    background: #fff;
+    border-radius: 6px;
+    padding: 28px 32px;
+    margin-bottom: 16px;
+}
+
+.detail-card h1 {
+    font-size: 26px;
+    display: inline-block;
+    margin-right: 16px;
+}
+
+.detail-card .salary {
+    font-size: 22px;
+}
+
+.detail-meta {
+    color: #888;
+    margin: 14px 0 20px;
+}
+
+.detail-meta .tag {
+    background: #f2f4f7;
+    border-radius: 3px;
+    padding: 3px 10px;
+    margin-right: 8px;
+    font-size: 12px;
+}
+
+.detail-card h3 {
+    font-size: 16px;
+    margin: 22px 0 10px;
+}
+
+.detail-card .text {
+    line-height: 1.9;
+    color: #555;
+    white-space: pre-wrap;
+}
+
+.detail-actions {
+    margin-top: 26px;
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.tip-ok {
+    color: #00a89f;
+    font-weight: bold;
+}
+
+/* ---------- 表格 ---------- */
+.table-card {
+    background: #fff;
+    border-radius: 6px;
+    padding: 8px 20px 16px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    text-align: left;
+    padding: 13px 10px;
+    border-bottom: 1px solid #f0f0f0;
+    vertical-align: top;
+}
+
+th {
+    color: #888;
+    font-weight: normal;
+}
+
+.status {
+    border-radius: 3px;
+    padding: 2px 9px;
+    font-size: 12px;
+    background: #eef2f7;
+    color: #5b7a99;
+    white-space: nowrap;
+}
+
+.status.on {
+    background: #e6f7f5;
+    color: #00a89f;
+}
+
+.status.off {
+    background: #f3f3f3;
+    color: #999;
+}
+
+.status.interview {
+    background: #fff3e0;
+    color: #e08a00;
+}
+
+.status.reject {
+    background: #fdecec;
+    color: #e55454;
+}
+
+.resume-text {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    max-width: 420px;
+}
+
+.inline-form {
+    display: inline;
+}
+
+.link-btn {
+    background: none;
+    border: none;
+    color: #00a89f;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 0;
+}
+
+.link-btn.danger {
+    color: #f56c6c;
+}
+
+/* ---------- 页脚 ---------- */
+.footer {
+    background: #20242b;
+    color: #9aa0a8;
+    text-align: center;
+    padding: 26px 0;
+    margin-top: 20px;
+    line-height: 2;
+}
